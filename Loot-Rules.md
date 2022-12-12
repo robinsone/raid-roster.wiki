@@ -15,7 +15,7 @@ Our general thoughts and approach about loot will be:
 - Their other contributions to the guild
 - What is best for the guild
 - Main characters get preference over alts
-- Core raiders are preferenced over trials.
+- Core raiders get preference over trials.
 
 With that being said, here are the 6 options that can be used to let us know that loots value. In order of importance.
 
@@ -45,4 +45,4 @@ No interest in the loot. If it's the only option available, it's likely to be di
 
 ## End Notes
 
-While we realize no system is perfect, I hope that we can make this work in order to be more productive in raids and kill more bosses. We are open to constructive critism or feedback.
+While we realize no system is perfect, I hope that we can make this work in order to be more productive in raids and kill more bosses. We are open to constructive critisme or feedback.
