@@ -35,11 +35,11 @@ This option is for those pieces of loot you think might serve as an alternative 
 
 Choose this option is the loot is a upgrade to your offspec. Keep in mind that established swap raiders will get a higher priority. 
 
-## Off Spec Greed
+### Off Spec Greed
 
 Just like `MS Greed` this is occasionally used for loot that while not an upgrade will be useful in niche situations.
 
-## Pass
+### Pass
 
 No interest in the loot. If it's the only option available, it's likely to be disenchanted or sold.
 
