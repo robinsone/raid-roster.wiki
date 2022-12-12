@@ -1,5 +1,3 @@
-# Loot Rules
-
 With Dragonflight comes the return of Master Loot! As a guild we want to make use of the RCLootCouncil addon to have more meaningful upgrades to our raid. Our hope is that the increased performance of the raid will propel us closer to getting that Cutting Edge achievement. This system will require a lot of trust from both officers and raiders. So I'm writing this guide in order to convey complete transparency and information.
 
 Please be aware that this is our first attempt at making this work so there might be some things we'll need to iron out.
