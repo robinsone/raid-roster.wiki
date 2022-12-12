@@ -1,1 +1,2 @@
-Welcome to the raid-roster wiki!
+Table of Contents 
+- [Loot Rules](https://github.com/robinsone/raid-roster/wiki/Loot-Rules)
