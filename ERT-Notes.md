@@ -1,3 +1,6 @@
+# Heroic
+## Dathea
+
 ```
 {H}
 - Healers will be split into two groups.
