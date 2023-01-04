@@ -22,3 +22,23 @@
 {time:5:48} Vodin - Aura Mastery
 {/H}
 ```
+
+## Broodkeeper Diurna
+
+```
+{H}
+{time:0:30} Rejudge - Revival	
+{time:0:30} Lrod - Healing Tide Totem
+{time:0:30} Lrod - Spirit Link Totem
+{time:1:00} Quad - Tranquility	
+{time:2:00} Vodin - Aura Mastery	
+{time:3:00} Quad - Tranquility (2)	
+{time:3:30} Rejudge - Revival (2)	
+{time:4:50} Lrod - Healing Tide Totem (2)	
+{time:4:50} Lrod - Spirit Link Totem (2)
+{time:5:45} Quad - Tranquility (3)
+{time:6:10} Rejudge - Revival (3)
+{time:6:10} Vodin - Aura Mastery (2)	
+{time:6:30} Lrod - Spirit Link Totem (3)
+{/H}
+```
