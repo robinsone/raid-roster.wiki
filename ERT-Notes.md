@@ -1,3 +1,14 @@
+# Mythic
+
+## Eranog
+```
+{time:1:00} Acegay - Tranquility	
+{time:1:20} Coffeê - Revival
+{time:1:25} Vodin - Aura Mastery
+{time:1:30} Drargon - Spirit Link Totem	
+{time:1:30} Drargon - Healing Tide Totem
+```
+
 # Heroic
 ## Dathea
 
