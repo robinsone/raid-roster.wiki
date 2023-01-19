@@ -9,6 +9,22 @@
 {time:1:30} Lrod- Healing Tide Totem
 ```
 
+## Terros
+```
+{time:0:14} Judge - Rewind	
+{time:0:33} Quad - Tranquility	
+{time:0:54} Vodin - Aura Mastery	
+{time:1:37} Lrod - Spirit Link Totem	
+{time:1:38} Lrod - Healing Tide Totem	
+{time:1:47} Ambulance - Power Word: Barrier	
+{time:2:52} Quad - Tranquility (2)	
+{time:3:27} Judge - Rewind (2)	
+{time:4:03} Vodin - Aura Mastery (2)	
+{time:4:50} Lrod - Spirit Link Totem (2)	
+{time:4:51} Lrod - Healing Tide Totem (2)	
+{time:5:01} Quad - Tranquility (3)
+```
+
 # Heroic
 ## Dathea
 
