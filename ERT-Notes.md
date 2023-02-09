@@ -12,7 +12,7 @@ Healing Tide Totem: {spell:108280}
 ```
 
 ## Eranog
-```
+```lua
 {time:1:00} Quad- Tranquility	
 {time:1:20} Judge - Revival
 {time:1:25} Vodin - Aura Mastery
@@ -21,7 +21,7 @@ Healing Tide Totem: {spell:108280}
 ```
 
 ## Terros
-```
+```lua
 {time:0:14} 
 {time:0:57} |cffff7c0aQuadraxes|r {spell:740}
 {time:1:50} |cfff48cbaVodin|r {spell:31821}
