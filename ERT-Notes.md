@@ -1,5 +1,14 @@
 # Mythic
 
+## abilities
+Tranquility: {spell:740}
+Aura Mastery: {spell:31821}
+Rewind: {spell:363534}
+Salvation: {spell:265202}
+Divine Hymn: {spell:64843}
+Spirit Link Totem: {spell:98008}
+Healing Tide Totem: {spell:108280}
+
 ## Eranog
 ```
 {time:1:00} Quad- Tranquility	
@@ -12,15 +21,15 @@
 ## Terros
 ```
 {time:0:14} 
-{time:0:57} |cffff7c0aQuadraxes|r - Tranq
-{time:1:50} |cfff48cbaVodin|r  - AM
-{time:2:33} |cff33937fJudgedraco|r - Rewind
-{time:3:27} |cffffffffAambulance|r - Salvation
-{time:4:10} |cffff7c0aQuadraxes|r - Tranq
-{time:5:03} |cfff48cbaVodin|r - AM, |cffffffffAambulance|r - Divine Hymn
-{time:5:46} |cff33937fJudgedraco|r - Rewind
+{time:0:57} |cffff7c0aQuadraxes|r {spell:740}
+{time:1:50} |cfff48cbaVodin|r {spell:31821}
+{time:2:33} |cff33937fJudgedraco|r {spell:363534}
+{time:3:27} |cffffffffAambulance|r {spell:265202}
+{time:4:10} |cffff7c0aQuadraxes|r {spell:740}
+{time:5:03} |cfff48cbaVodin|r {spell:31821}  |cffffffffAambulance|r {spell:64843}
+{time:5:46} |cff33937fJudgedraco|r {spell:363534}
 
-Save SLT and HTT for Mythic mechanic
+Save {spell:98008} and {spell:108280} for Mythic mechanic
 ```
 
 # Heroic
