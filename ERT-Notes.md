@@ -1,13 +1,15 @@
 # Mythic
 
 ## abilities
-- Tranquility: {spell:740}
-- Aura Mastery: {spell:31821}
-- Rewind: {spell:363534}
-- Salvation: {spell:265202}
-- Divine Hymn: {spell:64843}
-- Spirit Link Totem: {spell:98008}
-- Healing Tide Totem: {spell:108280}
+```lua
+Tranquility: {spell:740}
+Aura Mastery: {spell:31821}
+Rewind: {spell:363534}
+Salvation: {spell:265202}
+Divine Hymn: {spell:64843}
+Spirit Link Totem: {spell:98008}
+Healing Tide Totem: {spell:108280}
+```
 
 ## Eranog
 ```
