@@ -11,18 +11,16 @@
 
 ## Terros
 ```
-{time:0:14} Judge - Rewind	
-{time:0:33} Quad - Tranquility	
-{time:0:54} Vodin - Aura Mastery	
-{time:1:37} Lrod - Spirit Link Totem	
-{time:1:38} Lrod - Healing Tide Totem	
-{time:1:47} Ambulance - Power Word: Barrier	
-{time:2:52} Quad - Tranquility (2)	
-{time:3:27} Judge - Rewind (2)	
-{time:4:03} Vodin - Aura Mastery (2)	
-{time:4:50} Lrod - Spirit Link Totem (2)	
-{time:4:51} Lrod - Healing Tide Totem (2)	
-{time:5:01} Quad - Tranquility (3)
+{time:0:14} 
+{time:0:57} |cffff7c0aQuadraxes|r - Tranq
+{time:1:50} |cfff48cbaVodin|r  - AM
+{time:2:33} |cff33937fJudgedraco|r - Rewind
+{time:3:27} |cffffffffAambulance|r - Salvation
+{time:4:10} |cffff7c0aQuadraxes|r - Tranq
+{time:5:03} |cfff48cbaVodin|r - AM, |cffffffffAambulance|r - Divine Hymn
+{time:5:46} |cff33937fJudgedraco|r - Rewind
+
+Save SLT and HTT for Mythic mechanic
 ```
 
 # Heroic
