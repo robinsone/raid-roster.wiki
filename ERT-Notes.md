@@ -34,6 +34,18 @@ Healing Tide Totem: {spell:108280}
 Save {spell:98008} and {spell:108280} for Mythic mechanic
 ```
 
+## Sennarth
+```lua
+{time:0:03} Frostbreath Arachnid
+{time:0:05} |cffff7c0aQuadraxes|r {spell:740}
+{time:1:00} |cffffffffAambulance|r {spell:265202}
+{time:1:49} Frostbreath Arachnid
+{time:2:00} |cff33937fJudgedraco|r {spell:363534}  |cfff48cbaVodin|r {spell:31821}
+{time:3:26} Frostbreath Arachnid
+{time:3:30} |cffff7c0aQuadraxes|r {spell:740}
+{time:4:40} |cffffffffAambulance|r {spell:265202}
+```
+
 # Heroic
 ## Dathea
 
