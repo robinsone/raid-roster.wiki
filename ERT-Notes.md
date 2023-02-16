@@ -36,14 +36,30 @@ Save {spell:98008} and {spell:108280} for Mythic mechanic
 
 ## Sennarth
 ```lua
-{time:0:03} Frostbreath Arachnid
-{time:0:05} |cffff7c0aQuadraxes|r {spell:740}
-{time:1:00} |cffffffffAambulance|r {spell:265202}
-{time:1:49} Frostbreath Arachnid
-{time:2:00} |cff33937fJudgedraco|r {spell:363534}  |cfff48cbaVodin|r {spell:31821}
-{time:3:26} Frostbreath Arachnid
-{time:3:30} |cffff7c0aQuadraxes|r {spell:740}
-{time:4:40} |cffffffffAambulance|r {spell:265202}
+{time:0:03} Brolusk Nature's Vigil
+{time:0:03} Frostbreath Arachnid #1
+{time:0:18} |cffff7c0aQuadraxes|r {spell:740}
+{time:1:14} |cffffffffAambulance|r {spell:265202}
+{time:1:48} Frostbreath Arachnid #2
+{time:1:48} Brolusk Nature's Vigil
+{time:1:48} Bam Ancestral Guidance
+{time:1:58} Devo Darkness
+{time:2:06} Sigard Rallying Cry
+{time:2:07} |cff33937fJudgedraco|r {spell:363534}
+{time:2:41} |cfff48cbaVodin|r {spell:31821}
+{time:2:49} |cffffffffAambulance|r {spell:64843}
+{time:3:26} Frostbreath Arachnid #3
+{time:3:26} Brolusk Nature's Vigil
+{time:3:30} Bam Ancestral Guidance
+{time:3:45} |cffff7c0aQuadraxes|r {spell:740}
+{time:4:41} |cffffffffAambulance|r {spell:265202}
+{time:5:10} Brolusk Nature's Vigil
+{time:5:14} Sigard Rallying Cry
+{time:5:37} Devo Darkness
+{time:5:55} |cfff48cbaVodin|r {spell:31821}
+{time:6:09} |cffffffffAambulance|r {spell:64843}
+{time:6:28} |cff33937fJudgedraco|r {spell:363534}
+{time:6:30} Bam Ancestral Guidance
 ```
 
 # Heroic
