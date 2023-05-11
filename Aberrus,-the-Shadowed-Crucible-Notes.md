@@ -42,41 +42,52 @@ emerald communion {spell:370960}
 zephyr {spell:374227}
 
 # Kazzara
+```
 More lifebind than reversions
 {time:00:31}emerald communion {spell:370960}
 {time:01:46}dream flight {spell:359816}
 {time:01:55}rewind {spell:363534}
 {time:03:31}emerald communion {spell:370960}
+```
 
 # The Amalgamation Chamber
+```
 More lifebind than reversions
 {time:00:15}dream flight {spell:359816}
 {time:00:46}emerald communion {spell:370960}
 {time:01:22}rewind {spell:363534}
 {time:02:20}dream flight {spell:359816}
 {time:02:35}zephyr {spell:374227}
+```
 
 # The Forgotten Experiments
+```
 {time:00:50}emerald communion {spell:370960}
 {time:01:47}rewind {spell:363534}
 {time:01:59}zephyr {spell:374227}
 {time:02:03}dream flight {spell:359816}
+```
 
 # Assault of the zaqali
+```
 {time:00:37}emerald communion {spell:370960}
 {time:00:46}rewind {spell:363534}
 {time:01:35}zephyr {spell:374227}
 {time:01:41}dream flight {spell:359816}
+```
 
 # Rashok, the elder
+```
 {time:00:50}emerald communion {spell:370960}
 {time:01:01}dream flight {spell:359816}
 {time:01:12}zephyr {spell:374227}
 {time:01:54}rewind {spell:363534}
 {time:03:09}dream flight {spell:359816}
 {time:03:54}emerald communion {spell:370960}
+```
 
 # The vigilant Steward, Zkarn
+```
 {time:00:16}emerald communion {spell:370960}
 {time:00:49}rewind {spell:363534}
 {time:01:05}zephyr {spell:374227}
@@ -85,26 +96,33 @@ More lifebind than reversions
 {time:03:43}emerald communion {spell:370960}
 {time:04:08}rewind {spell:363534}
 {time:04:10}dream flight {spell:359816}
+```
 
 # Magmorax
+```
 {time:00:24}zephyr {spell:374227}
 {time:00:29}dream flight {spell:359816}
 {time:01:04}rewind {spell:363534}
 {time:01:35}emerald communion {spell:370960}
 {time:02:40}dream flight {spell:359816}
+```
 
 # Echo of Neltharion
+```
 {time:00:30}dream flight {spell:359816}
 {time:00:58}zephyr {spell:374227}
 {time:02:14}rewind {spell:363534}
 {time:02:48}dream flight {spell:359816}
 {time:03:17}emerald communion {spell:370960}
 {time:03:25}zephyr {spell:374227}
+```
 
 # Echo of Neltharion
+```
 {time:00:11}emerald communion {spell:370960}
 {time:01:05}dream flight {spell:359816}
 {time:01:31}rewind {spell:363534}
 {time:03:51}dream flight {spell:359816}
 {time:05:09}rewind {spell:363534}
+```
 
